@@ -1,0 +1,352 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Gestão à vista Réveillon Na Ilha</title></head><body>
+<style>
+@font-face{font-family:"Banano";src:url(banano.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"Afacad";src:url(afacad.woff2) format("woff2");font-weight:400 700;font-display:swap}
+html,body{margin:0;background:#334A5C}.dash-skeleton{}
+.ni{min-height:100vh;--paper:#EEE9DD;--sand:#CECEC6;--slate:#334A5C;--teal:#334343;--sage:#4F736A;--ink:#233340;
+  font-family:"Afacad",system-ui,sans-serif;color:var(--paper);background:var(--slate);
+  position:relative;overflow:hidden;font-size:clamp(15px,1.15vw,22px);line-height:1.3;font-variant-numeric:tabular-nums}
+.ni *{box-sizing:border-box;min-width:0}
+.ni-ban{font-family:"Banano","Afacad",sans-serif;font-weight:400;letter-spacing:.01em;line-height:.95}
+.ni-oy{position:absolute;right:-6%;bottom:-14%;width:52%;opacity:.07;pointer-events:none}
+.ni-top{display:flex;align-items:center;gap:clamp(12px,2vw,36px);padding:clamp(14px,1.6vw,28px) clamp(16px,2.4vw,44px);position:relative}
+.ni-logo{height:clamp(44px,4.6vw,86px);width:auto}
+.ni-tt{flex:1}
+.ni-tt h1{margin:0;font-family:"Banano","Afacad",sans-serif;font-weight:400;font-size:clamp(26px,3vw,56px);line-height:1;color:var(--paper)}
+.ni-tt p{margin:.25em 0 0;color:var(--sand);font-size:.95em}
+.ni-clock{text-align:right}
+.ni-clock b{display:block;font-family:"Banano","Afacad",sans-serif;font-weight:400;font-size:clamp(26px,2.8vw,52px);line-height:1}
+.ni-clock span{color:var(--sand);font-size:.85em}
+.ni-hero{margin:0 clamp(16px,2.4vw,44px);background:var(--teal);border-radius:22px;padding:clamp(16px,1.8vw,30px) clamp(18px,2.2vw,40px);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(14px,2.4vw,44px);align-items:center;position:relative}
+.ni-lbl{font-size:.82em;letter-spacing:.14em;text-transform:uppercase;color:var(--sand);font-weight:600}
+.ni-big{font-family:"Banano","Afacad",sans-serif;font-weight:400;font-size:clamp(54px,6.4vw,122px);line-height:.9;color:var(--paper)}
+.ni-of{font-size:1.1em;color:var(--sand)}
+.ni-bar{height:clamp(16px,1.5vw,28px);border-radius:99px;background:rgba(238,233,221,.14);overflow:hidden;position:relative}
+.ni-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--sage),var(--paper));width:0}
+.ni-barrow{display:flex;justify-content:space-between;margin-top:.5em;color:var(--sand);font-size:.9em;gap:1em;flex-wrap:wrap}
+.ni-side{text-align:right}
+.ni-side .ni-big{font-size:clamp(40px,4.4vw,84px)}
+.ni-body{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(14px,1.6vw,28px);padding:clamp(14px,1.6vw,28px) clamp(16px,2.4vw,44px);position:relative}
+.ni-panel{background:var(--paper);color:var(--ink);border-radius:22px;padding:clamp(16px,1.6vw,30px);min-height:clamp(300px,28vw,520px);position:relative;overflow:hidden}
+.ni-panel h2{margin:0 0 .2em;font-family:"Banano","Afacad",sans-serif;font-weight:400;font-size:clamp(22px,2vw,38px);line-height:1;color:var(--slate)}
+.ni-panel .ni-sub{margin:0 0 .8em;color:#5b6a72;font-size:.92em}
+.ni-chart{width:100%;height:clamp(200px,19vw,360px);position:relative}
+.ni-chart svg{display:block;width:100%;height:100%;overflow:visible}
+.ni-chart text{font-family:"Afacad",sans-serif;fill:#5b6a72;font-size:13px}
+.ni-tip{position:absolute;pointer-events:none;background:var(--slate);color:var(--paper);padding:6px 10px;border-radius:10px;font-size:14px;white-space:nowrap;transform:translate(-50%,-115%);opacity:0;transition:opacity .15s}
+.ni-side-panel{background:var(--sage);color:var(--paper)}
+.ni-side-panel h2{color:var(--paper)}
+.ni-side-panel .ni-sub{color:#d7dfdb}
+.ni-sec{margin-bottom:1.1em}
+.ni-sec-h{display:flex;justify-content:space-between;align-items:baseline;gap:1em}
+.ni-sec-h b{font-size:1.15em}
+.ni-sec-h span{font-family:"Banano","Afacad",sans-serif;font-size:1.9em;line-height:1}
+.ni-sec .ni-bar{background:rgba(238,233,221,.22);height:14px;margin-top:.35em}
+.ni-sec .ni-bar i{background:var(--paper)}
+.ni-sec small{display:block;color:#d7dfdb;margin-top:.3em;font-size:.85em}
+.ni-icons{display:flex;gap:clamp(10px,1.4vw,26px);margin-top:1.2em;opacity:.55}
+.ni-icons img{height:clamp(26px,2.4vw,46px);width:auto}
+.ni-nights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.4vw,24px)}
+.ni-night{background:var(--teal);color:var(--paper);border-radius:20px;padding:clamp(14px,1.4vw,26px);display:flex;flex-direction:column;gap:.4em;min-height:clamp(220px,20vw,380px)}
+.ni-night .d{font-family:"Banano","Afacad",sans-serif;font-size:clamp(34px,3.6vw,68px);line-height:.95}
+.ni-night .a{font-size:1.25em;font-weight:600}
+.ni-night .n{font-family:"Banano","Afacad",sans-serif;font-size:clamp(30px,2.8vw,54px);line-height:1;margin-top:auto}
+.ni-night .s{color:var(--sand);font-size:.9em}
+.ni-night.on{background:var(--sage)}
+.ni-nets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.4vw,24px)}
+.ni-net{background:var(--slate);color:var(--paper);border-radius:20px;padding:clamp(14px,1.4vw,26px)}
+.ni-net .h{font-size:1.15em;font-weight:600}
+.ni-net .h small{display:block;color:var(--sand);font-weight:400;font-size:.8em}
+.ni-kpis{display:flex;gap:clamp(14px,2.2vw,40px);margin-top:.7em;flex-wrap:wrap}
+.ni-kpis div span{display:block;font-family:"Banano","Afacad",sans-serif;font-size:clamp(34px,3.4vw,64px);line-height:1}
+.ni-kpis div em{font-style:normal;color:var(--sand);font-size:.88em}
+.ni-note{color:#5b6a72;font-size:.85em;margin-top:.8em}
+.ni-tabs{display:flex;gap:10px;padding:0 clamp(16px,2.4vw,44px) clamp(14px,1.6vw,26px);flex-wrap:wrap;align-items:center;position:relative}
+.ni-tab{font:inherit;font-size:.8em;letter-spacing:.12em;text-transform:uppercase;font-weight:600;border:1px solid rgba(238,233,221,.35);background:transparent;color:var(--paper);border-radius:99px;padding:.55em 1.2em;cursor:pointer;min-height:40px}
+.ni-tab.on{background:var(--paper);color:var(--slate);border-color:var(--paper)}
+.ni-tab:focus-visible{outline:2px solid var(--paper);outline-offset:2px}
+.ni-pause{margin-left:auto;color:var(--sand);font-size:.8em}
+.ni-motto{position:absolute;left:clamp(16px,2.4vw,44px);bottom:clamp(60px,5vw,90px);display:none}
+.ni-fs{font:inherit;font-size:.8em;letter-spacing:.12em;text-transform:uppercase;font-weight:600;border:0;background:var(--paper);color:var(--slate);border-radius:99px;padding:.55em 1.2em;cursor:pointer;min-height:40px}
+.ni-fs:focus-visible{outline:2px solid var(--paper);outline-offset:2px}
+.ni-fsmsg{color:var(--sand);font-size:.8em;width:100%}
+.ni:fullscreen{height:100vh;overflow:auto;font-size:clamp(15px,1.3vw,26px)}
+.ni:fullscreen .ni-panel{min-height:calc(100vh - clamp(330px,26vw,480px))}
+.ni:fullscreen .ni-chart{height:calc(100vh - clamp(520px,40vw,760px));min-height:200px}
+@media (max-width:900px){
+  .ni-hero{grid-template-columns:minmax(0,1fr)}
+  .ni-side{text-align:left}
+  .ni-body{grid-template-columns:minmax(0,1fr)}
+  .ni-nights,.ni-nets{grid-template-columns:minmax(0,1fr)}
+  .ni-clock{display:none}
+}
+@media (prefers-reduced-motion:no-preference){.ni-bar i{transition:width var(--cds-dur-slow,.8s) var(--cds-ease-out,ease-out)}}
+</style>
+
+<div class="ni" id="na-ilha">
+  <img class="ni-oy" src="oyster.png" alt="">
+
+  <header class="ni-top" id="topo">
+    <img class="ni-logo" src="logo_light.png" alt="Na Ilha Réveillon 27">
+    <div class="ni-tt">
+      <h1>Gestão à vista</h1>
+      <p>Réveillon Na Ilha · Parque Náutico Walter Lange · 31/12</p>
+    </div>
+    <div class="ni-clock"><b data-draw="clock">—</b><span data-draw="today">—</span></div>
+  </header>
+
+  <section class="ni-hero" id="ingressos-3112" data-embeddable>
+    <div>
+      <div class="ni-lbl">Público 31/12 · Bruno Diegues</div>
+      <div class="ni-big dash-skeleton" data-source="noites" data-field="publico" data-where="noite=31/12" data-draw="pub">—</div>
+      <div class="ni-of">de <span data-source="noites" data-field="capacidade" data-where="noite=31/12" data-draw="cap">—</span> lugares</div>
+    </div>
+    <div>
+      <div class="ni-bar" role="img" aria-label="Ocupação da noite de 31/12"><i data-draw="bar"></i></div>
+      <div class="ni-barrow">
+        <span><b data-source="ocupacao_3112" data-draw="occ">—</b> ocupado</span>
+        <span><b data-source="noites" data-field="vendidos" data-where="noite=31/12" data-draw="vend">—</b> vendidos + <b data-source="noites" data-field="cortesias" data-where="noite=31/12" data-draw="cort">—</b> cortesias</span>
+        <span>faltam <b data-source="ritmo" data-field="faltam_sold_out" data-row="0" data-draw="falta">—</b> para esgotar</span>
+      </div>
+    </div>
+    <div class="ni-side">
+      <div class="ni-lbl">Faltam</div>
+      <div class="ni-big"><span data-source="ritmo" data-field="dias_restantes" data-row="0" data-draw="dias">—</span></div>
+      <div class="ni-of">dias para a virada</div>
+    </div>
+  </section>
+
+  <section class="ni-view" id="vendas">
+    <div class="ni-body">
+      <div class="ni-panel" id="vendas-diarias" data-embeddable>
+        <h2>Vendas por dia</h2>
+        <p class="ni-sub">Últimos 14 dias de ingressos vendidos para 31/12. A linha mostra quanto precisa vender por dia para esgotar.</p>
+        <div class="ni-chart" data-source="vendas_diarias ritmo" data-draw="daily"></div>
+      </div>
+      <div class="ni-panel ni-side-panel" id="ritmo-setores" data-embeddable>
+        <h2>Ritmo e setores</h2>
+        <p class="ni-sub">31/12, em ingressos</p>
+        <div class="ni-kpis" style="margin:0 0 1.2em">
+          <div><span data-source="ritmo" data-field="media_ultima_semana" data-row="0" data-draw="semana">—</span><em>por dia na última semana</em></div>
+          <div><span data-source="ritmo" data-field="meta_diaria_sold_out" data-row="0" data-draw="meta">—</span><em>por dia para esgotar</em></div>
+        </div>
+        <div data-draw="setores" data-source="setores"></div>
+        <p class="ni-sub" style="margin-top:.4em">No ritmo atual, a noite chega a <b data-source="projecao_3112" data-draw="proj">—</b> pessoas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ni-view" id="redes" hidden>
+    <div class="ni-body">
+      <div class="ni-panel" id="perfis" data-embeddable>
+        <h2>Redes sociais</h2>
+        <p class="ni-sub">Perfis do Na Ilha</p>
+        <div class="ni-nets" data-draw="nets" data-source="redes"></div>
+        <p class="ni-note">O engajamento dos posts do Instagram entra aqui quando o perfil puder ser lido com login.</p>
+      </div>
+      <div class="ni-panel ni-side-panel" id="tiktok-views" data-embeddable>
+        <h2>TikTok</h2>
+        <p class="ni-sub"><b data-source="views_total" data-draw="vtot">—</b> visualizações nos últimos 16 vídeos · média de <b data-source="views_media" data-draw="vmed">—</b> por vídeo</p>
+        <div class="ni-chart" data-source="tiktok_videos" data-draw="views"></div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="ni-tabs" aria-label="Telas">
+    <button class="ni-tab on" type="button" data-go="vendas">Vendas</button>
+    <button class="ni-tab" type="button" data-go="redes">Redes</button>
+    <span class="ni-pause">As telas passam sozinhas a cada 20 segundos · atualizado <b data-draw="upd">—</b></span>
+    <button class="ni-fs" type="button" id="tela-cheia"><span class="ni-fs-on">Tela cheia</span><span class="ni-fs-off" hidden>Sair da tela cheia</span></button>
+    <p class="ni-fsmsg" id="tela-cheia-aviso" hidden>O navegador não deixou abrir em tela cheia aqui. Abra o painel numa aba própria e use Ctrl+Cmd+F no Mac ou F11 no Windows.</p>
+  </nav>
+</div>
+
+<script src="d3.min.js"></script>
+<script>
+(function(){
+  var DATA=null, draws=[], calcs={}, cache={};
+  function st(id){ if(calcs[id]){ if(!DATA) return {status:'loading',data:null}; if(!(id in cache)){ var c=calcs[id]; cache[id]=c.fn.apply(null,c.inputs.map(function(i){return DATA[i]||[];})); } return {status:'ok',data:cache[id]}; }
+    if(!DATA) return {status:'loading',data:[]}; return {status: DATA[id]?'ok':'error', data: DATA[id]||[]}; }
+  function run(){ draws.forEach(function(d){ document.querySelectorAll('[data-draw="'+d.name+'"]').forEach(function(el){ try{ if(typeof d.fn==='function') d.fn(el); else { if(!el.__m){ el.textContent=''; el.__m=true; el.__made=d.fn.mount(el);} d.fn.update&&d.fn.update(el,el.__made);} }catch(e){console.error(e);} }); }); }
+  window.dash={ data:st, calc:function(id,o){calcs[id]=o;}, loader:function(){}, onData:function(f){draws.push({name:'__',fn:f});}, draw:function(n,f){ if(f) draws.push({name:n,fn:f}); else run(); }, colors:['#4F736A'], params:function(){return {};}, setParams:function(){}, setLink:function(){} };
+  function load(){ fetch('data.json?t='+Date.now()).then(function(r){return r.json();}).then(function(j){ DATA=j; cache={}; run(); }).catch(function(){ run(); }); }
+  window.addEventListener('DOMContentLoaded', function(){ run(); load(); setInterval(load, 30*60*1000); });
+  var rt; window.addEventListener('resize', function(){ clearTimeout(rt); rt=setTimeout(run,150); });
+})();
+</script>
+<script>
+{
+  const fmt = (n) => n == null ? '—' : d3.format(',')(n).replace(/,/g, '.');
+  const pct = (x) => Math.round(x * 100) + '%';
+  const row = (id, key, val) => { const d = dash.data(id); return d.status === 'ok' ? d.data.find((r) => String(r[key]) === val) : null; };
+  const num = (v) => v == null || v === '' ? null : +v;
+
+  dash.calc('ocupacao_3112', {
+    inputs: ['noites'], title: 'Ocupação 31/12', description: 'Público (vendidos + cortesias) dividido pela capacidade da noite de 31/12.',
+    fn: (noites) => { const r = noites.find((x) => x.noite === '31/12'); return r && +r.capacidade ? +r.publico / +r.capacidade : null; }
+  });
+  dash.calc('projecao_3112', {
+    inputs: ['noites', 'ritmo'], title: 'Projeção 31/12 no ritmo atual', description: 'Público de hoje mais a média de vendas da última semana vezes os dias que faltam.',
+    fn: (noites, ritmo) => { const r = noites.find((x) => x.noite === '31/12'); const m = ritmo[0]; return r && m ? Math.min(+r.capacidade, +r.publico + Math.round(+m.media_ultima_semana * +m.dias_restantes)) : null; }
+  });
+  dash.calc('views_total', {
+    inputs: ['tiktok_videos'], title: 'Visualizações no TikTok', description: 'Soma das visualizações dos vídeos lidos no perfil.',
+    fn: (videos) => d3.sum(videos, (v) => +v.visualizacoes)
+  });
+  dash.calc('views_media', {
+    inputs: ['tiktok_videos'], title: 'Média por vídeo no TikTok', description: 'Visualizações somadas divididas pelo número de vídeos.',
+    fn: (videos) => videos.length ? Math.round(d3.mean(videos, (v) => +v.visualizacoes)) : null
+  });
+
+  const unsk = (el, st) => { if (st !== 'loading') el.classList.remove('dash-skeleton'); };
+  const cell = (name, id, field, key) => dash.draw(name, (el) => {
+    const d = dash.data(id); unsk(el, d.status);
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    const r = key ? d.data.find((x) => x.noite === key) : d.data[0];
+    el.textContent = r ? fmt(num(r[field])) : '—';
+  });
+  cell('pub', 'noites', 'publico', '31/12');
+  cell('cap', 'noites', 'capacidade', '31/12');
+  cell('vend', 'noites', 'vendidos', '31/12');
+  cell('cort', 'noites', 'cortesias', '31/12');
+  cell('falta', 'ritmo', 'faltam_sold_out');
+  cell('dias', 'ritmo', 'dias_restantes');
+  cell('semana', 'ritmo', 'media_ultima_semana');
+  cell('meta', 'ritmo', 'meta_diaria_sold_out');
+
+  const calcCell = (name, id, f) => dash.draw(name, (el) => { const d = dash.data(id); el.textContent = d.status === 'ok' && d.data != null ? f(d.data) : '—'; });
+  calcCell('occ', 'ocupacao_3112', pct);
+  calcCell('proj', 'projecao_3112', fmt);
+  calcCell('vtot', 'views_total', fmt);
+  calcCell('vmed', 'views_media', fmt);
+
+  dash.draw('bar', (el) => { const d = dash.data('ocupacao_3112'); el.style.width = d.status === 'ok' && d.data != null ? Math.min(100, d.data * 100) + '%' : '0'; });
+
+  dash.draw('clock', { mount: (el) => { const t = () => { el.textContent = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }); }; t(); return setInterval(t, 15000); }, update: () => {}, unmount: (el, h) => clearInterval(h) });
+  dash.draw('today', (el) => { const s = new Date().toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' }); el.textContent = s.charAt(0).toUpperCase() + s.slice(1); });
+
+  dash.draw('setores', (el) => {
+    const d = dash.data('setores');
+    el.replaceChildren();
+    if (d.status !== 'ok') { el.textContent = d.status === 'error' ? 'Não foi possível carregar os setores.' : '—'; return; }
+    d.data.filter((r) => r.noite === '31/12').forEach((r, i) => {
+      const pub = +r.vendidos + +r.cortesias, cap = +r.capacidade;
+      const box = document.createElement('div'); box.className = 'ni-sec';
+      const h = document.createElement('div'); h.className = 'ni-sec-h';
+      const b = document.createElement('b'); b.textContent = r.setor;
+      const s = document.createElement('span'); s.textContent = pct(pub / cap);
+      h.append(b, s);
+      const bar = document.createElement('div'); bar.className = 'ni-bar';
+      const fill = document.createElement('i'); fill.style.width = Math.min(100, pub / cap * 100) + '%'; bar.append(fill);
+      const sm = document.createElement('small');
+      const v = document.createElement('span'); v.dataset.source = 'setores'; v.dataset.field = 'vendidos'; v.dataset.where = 'setor=' + encodeURIComponent(r.setor).replace(/%20/g, ' '); v.textContent = fmt(+r.vendidos);
+      const c = document.createElement('span'); c.dataset.source = 'setores'; c.dataset.field = 'capacidade'; c.dataset.where = v.dataset.where; c.textContent = fmt(cap);
+      const k = document.createElement('span'); k.dataset.source = 'setores'; k.dataset.field = 'cortesias'; k.dataset.where = v.dataset.where; k.textContent = fmt(+r.cortesias);
+      sm.append(v, ' vendidos + ', k, ' cortesias de ', c, ' lugares');
+      box.append(h, bar, sm); el.append(box);
+    });
+    const icons = document.createElement('div'); icons.className = 'ni-icons';
+    ['ic_ponte_l.png','ic_tainha_l.png','ic_forte_l.png','ic_ilha_l.png','ic_ostra_l.png','ic_renda_l.png'].forEach((id) => { const im = document.createElement('img'); im.src = id; im.alt = ''; icons.append(im); });
+    el.append(icons);
+  });
+
+  const barChart = (el, rows, opt) => {
+    el.replaceChildren();
+    const W = el.clientWidth || 600, H = el.clientHeight || 260;
+    const m = { t: 24, r: 12, b: 28, l: 34 };
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', opt.label);
+    const x = d3.scaleBand().domain(rows.map(opt.x)).range([m.l, W - m.r]).padding(0.28);
+    const ymax = d3.max([d3.max(rows, opt.y) || 0, opt.ref || 0]) * 1.12 || 1;
+    const y = d3.scaleLinear().domain([0, ymax]).nice().range([H - m.b, m.t]);
+    svg.append('g').selectAll('line').data(y.ticks(4)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y).attr('stroke', '#CECEC6').attr('stroke-width', 1);
+    svg.append('g').selectAll('text').data(y.ticks(4)).join('text').attr('x', m.l - 6).attr('y', (d) => y(d) + 4).attr('text-anchor', 'end').text((d) => fmt(d));
+    const every = Math.ceil(rows.length / Math.max(2, Math.floor((W - m.l) / 46)));
+    svg.append('g').selectAll('text').data(rows.filter((d, i) => i % every === 0)).join('text').attr('x', (d) => x(opt.x(d)) + x.bandwidth() / 2).attr('y', H - 8).attr('text-anchor', 'middle').text(opt.xl);
+    const tip = document.createElement('div'); tip.className = 'ni-tip'; el.append(tip);
+    svg.append('g').selectAll('rect').data(rows).join('rect')
+      .attr('x', (d) => x(opt.x(d))).attr('width', x.bandwidth()).attr('y', (d) => y(opt.y(d))).attr('height', (d) => y(0) - y(opt.y(d))).attr('rx', Math.min(8, x.bandwidth() / 3))
+      .style('fill', opt.color)
+      .on('pointerenter pointermove', (ev, d) => { tip.textContent = opt.tip(d); tip.style.left = (x(opt.x(d)) + x.bandwidth() / 2) / W * 100 + '%'; tip.style.top = y(opt.y(d)) / H * 100 + '%'; tip.style.opacity = 1; })
+      .on('pointerleave', () => { tip.style.opacity = 0; });
+    if (opt.ref) {
+      svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(opt.ref)).attr('y2', y(opt.ref)).attr('stroke', '#334A5C').attr('stroke-width', 2.5).attr('stroke-dasharray', '7 6');
+      svg.append('text').attr('x', W - m.r).attr('y', y(opt.ref) - 8).attr('text-anchor', 'end').style('fill', '#334A5C').style('font-weight', 600).style('font-size', '15px').text(opt.refl);
+    }
+  };
+
+  dash.draw('daily', (el) => {
+    const d = dash.data('vendas_diarias'), r = dash.data('ritmo');
+    if (d.status !== 'ok') { el.textContent = d.status === 'error' ? 'Não foi possível carregar as vendas por dia.' : '—'; return; }
+    const ref = r.status === 'ok' && r.data[0] ? +r.data[0].meta_diaria_sold_out : null;
+    const rows = d.data.filter((x) => x.noite === '31/12');
+    barChart(el, rows, {
+      label: 'Ingressos vendidos por dia para 31/12, com a meta diária para esgotar', x: (v) => v.data, y: (v) => +v.vendidos,
+      xl: (v) => d3.utcFormat('%d/%m')(new Date(v.data + 'T00:00:00Z')), color: '#4F736A',
+      tip: (v) => d3.utcFormat('%d/%m')(new Date(v.data + 'T00:00:00Z')) + ': ' + fmt(+v.vendidos) + ' ingressos', ref, refl: ref ? 'Para esgotar: ' + fmt(ref) + ' por dia' : ''
+    });
+  });
+
+  dash.draw('views', (el) => {
+    const d = dash.data('tiktok_videos');
+    if (d.status !== 'ok') { el.textContent = d.status === 'error' ? 'Não foi possível carregar os vídeos.' : '—'; return; }
+    const rows = d.data.slice().sort((a, b) => +b.ordem - +a.ordem);
+    barChart(el, rows, { label: 'Visualizações dos vídeos do TikTok, do mais antigo ao mais recente', x: (v) => String(v.ordem), y: (v) => +v.visualizacoes, xl: (v) => String(v.ordem), color: '#EEE9DD', tip: (v) => v.video + ': ' + fmt(+v.visualizacoes) + ' visualizações' });
+    el.querySelectorAll('text').forEach((t) => { t.style.fill = '#e4ebe8'; });
+  });
+
+  dash.draw('nets', (el) => {
+    const d = dash.data('redes');
+    el.replaceChildren();
+    if (d.status !== 'ok') { el.textContent = d.status === 'error' ? 'Não foi possível carregar as redes.' : '—'; return; }
+    d.data.forEach((r) => {
+      const c = document.createElement('div'); c.className = 'ni-net';
+      const h = document.createElement('div'); h.className = 'h'; h.textContent = r.rede;
+      const sm = document.createElement('small'); sm.textContent = r.perfil; h.append(sm);
+      const k = document.createElement('div'); k.className = 'ni-kpis';
+      const add = (val, field, lab) => { const w = document.createElement('div'); const sp = document.createElement('span'); sp.textContent = val; if (field) { sp.dataset.source = 'redes'; sp.dataset.field = field; sp.dataset.where = 'rede=' + r.rede; } const em = document.createElement('em'); em.textContent = lab; w.append(sp, em); k.append(w); };
+      add(r.seguidores_texto || fmt(num(r.seguidores)), 'seguidores_texto', 'seguidores');
+      add(fmt(num(r.conteudos)), 'conteudos', r.conteudos_rotulo);
+      if (num(r.curtidas) != null) add(fmt(num(r.curtidas)), 'curtidas', 'curtidas no perfil');
+      c.append(h, k); el.append(c);
+    });
+  });
+
+  dash.draw('upd', (el) => { const d = dash.data('meta'); el.textContent = d.status === 'ok' && d.data[0] ? new Date(d.data[0].atualizado).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : '—'; });
+
+  // tela cheia
+  const root = document.querySelector('.ni');
+  const fsBtns = document.querySelectorAll('.ni-fs');
+  const fsSync = () => {
+    const on = !!document.fullscreenElement;
+    document.querySelectorAll('.ni-fs-on').forEach((e) => { e.hidden = on; });
+    document.querySelectorAll('.ni-fs-off').forEach((e) => { e.hidden = !on; });
+  };
+  fsBtns.forEach((b) => b.addEventListener('click', async () => {
+    let ok = true;
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else if (root && root.requestFullscreen) await root.requestFullscreen({ navigationUI: 'hide' });
+      else ok = false;
+    } catch { ok = false; }
+    document.querySelectorAll('#tela-cheia-aviso').forEach((p) => { p.hidden = ok; });
+    fsSync();
+  }));
+  document.addEventListener('fullscreenchange', () => { fsSync(); window.dispatchEvent(new Event('resize')); });
+
+  // rotation between screens
+  const views = ['vendas', 'redes'];
+  let cur = 0, timer = null;
+  const show = (i) => {
+    cur = (i + views.length) % views.length;
+    document.querySelectorAll('.ni-view').forEach((s) => { s.hidden = s.id !== views[cur]; });
+    document.querySelectorAll('.ni-tab').forEach((b) => { b.classList.toggle('on', b.dataset.go === views[cur]); b.setAttribute('aria-pressed', b.dataset.go === views[cur] ? 'true' : 'false'); });
+  };
+  const start = () => { clearInterval(timer); timer = setInterval(() => show(cur + 1), 20000); };
+  document.querySelectorAll('.ni-tab').forEach((b) => b.addEventListener('click', () => { show(views.indexOf(b.dataset.go)); start(); }));
+  const h = (location.hash || '').slice(1);
+  if (views.includes(h)) show(views.indexOf(h));
+  start();
+}
+</script>
+
+</body></html>

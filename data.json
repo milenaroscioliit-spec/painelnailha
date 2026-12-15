@@ -1,0 +1,221 @@
+{
+ "noites": [
+  {
+   "noite": "31/12",
+   "data": "2026-12-31",
+   "atracao": "Bruno Diegues",
+   "vendidos": 773,
+   "cortesias": 94,
+   "publico": 867,
+   "capacidade": 2500,
+   "status": "À venda"
+  }
+ ],
+ "setores": [
+  {
+   "noite": "31/12",
+   "setor": "Open Bar",
+   "capacidade": 2000,
+   "vendidos": 476,
+   "cortesias": 71
+  },
+  {
+   "noite": "31/12",
+   "setor": "All Inclusive",
+   "capacidade": 500,
+   "vendidos": 297,
+   "cortesias": 23
+  }
+ ],
+ "vendas_diarias": [
+  {
+   "noite": "31/12",
+   "data": "2026-12-01",
+   "vendidos": 8
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-02",
+   "vendidos": 16
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-03",
+   "vendidos": 31
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-04",
+   "vendidos": 30
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-05",
+   "vendidos": 8
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-06",
+   "vendidos": 25
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-07",
+   "vendidos": 11
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-08",
+   "vendidos": 23
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-09",
+   "vendidos": 26
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-10",
+   "vendidos": 22
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-11",
+   "vendidos": 20
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-12",
+   "vendidos": 7
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-13",
+   "vendidos": 18
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-14",
+   "vendidos": 16
+  }
+ ],
+ "ritmo": [
+  {
+   "noite": "31/12",
+   "dias_venda": 96,
+   "media_diaria_total": 8,
+   "media_ultima_semana": 19,
+   "dias_restantes": 16,
+   "meta_sold_out": 2500,
+   "faltam_sold_out": 1633,
+   "meta_diaria_sold_out": 102
+  }
+ ],
+ "redes": [
+  {
+   "rede": "Instagram",
+   "perfil": "@nailhareveillon",
+   "seguidores": 14000,
+   "seguidores_texto": "14 mil",
+   "conteudos": 70,
+   "conteudos_rotulo": "posts",
+   "curtidas": null
+  },
+  {
+   "rede": "TikTok",
+   "perfil": "@nailhareveillon",
+   "seguidores": 83,
+   "seguidores_texto": "83",
+   "conteudos": 16,
+   "conteudos_rotulo": "vídeos",
+   "curtidas": 1009
+  }
+ ],
+ "tiktok_videos": [
+  {
+   "ordem": 1,
+   "video": "Vídeo 1",
+   "visualizacoes": 1705
+  },
+  {
+   "ordem": 2,
+   "video": "Vídeo 2",
+   "visualizacoes": 570
+  },
+  {
+   "ordem": 3,
+   "video": "Vídeo 3",
+   "visualizacoes": 166
+  },
+  {
+   "ordem": 4,
+   "video": "Vídeo 4",
+   "visualizacoes": 4317
+  },
+  {
+   "ordem": 5,
+   "video": "Vídeo 5",
+   "visualizacoes": 3373
+  },
+  {
+   "ordem": 6,
+   "video": "Vídeo 6",
+   "visualizacoes": 205
+  },
+  {
+   "ordem": 7,
+   "video": "Vídeo 7",
+   "visualizacoes": 360
+  },
+  {
+   "ordem": 8,
+   "video": "Vídeo 8",
+   "visualizacoes": 627
+  },
+  {
+   "ordem": 9,
+   "video": "Vídeo 9",
+   "visualizacoes": 254
+  },
+  {
+   "ordem": 10,
+   "video": "Vídeo 10",
+   "visualizacoes": 2939
+  },
+  {
+   "ordem": 11,
+   "video": "Vídeo 11",
+   "visualizacoes": 196
+  },
+  {
+   "ordem": 12,
+   "video": "Vídeo 12",
+   "visualizacoes": 374
+  },
+  {
+   "ordem": 13,
+   "video": "Vídeo 13",
+   "visualizacoes": 555
+  },
+  {
+   "ordem": 14,
+   "video": "Vídeo 14",
+   "visualizacoes": 116
+  },
+  {
+   "ordem": 15,
+   "video": "Vídeo 15",
+   "visualizacoes": 303
+  },
+  {
+   "ordem": 16,
+   "video": "Vídeo 16",
+   "visualizacoes": 69
+  }
+ ],
+ "meta": [
+  {
+   "atualizado": "2026-12-15T15:18:00-03:00"
+  }
+ ]
+}
