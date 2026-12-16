@@ -217,5 +217,68 @@
   {
    "atualizado": "2026-12-16T16:20:00-03:00"
   }
+ ],
+ "estrategias": [
+  {
+   "area": "vendas",
+   "ordem": 1,
+   "titulo": "Mesa reservada para grupos no Open Bar",
+   "texto": "Turmas que compram juntas ganham mesa reservada, com reserva pelo WhatsApp.",
+   "base": "Mercado: é assim que o Réveillon Quai vende grupos. Dado: Open Bar tem mais lugares livres."
+  },
+  {
+   "area": "vendas",
+   "ordem": 2,
+   "titulo": "Entrar em clube de vantagens",
+   "texto": "Oferta só para associados, limitada ao Open Bar e com prazo curto.",
+   "base": "Mercado: o Clube NSC divulga 18 réveillons de SC, e o Na Ilha não está na lista."
+  },
+  {
+   "area": "vendas",
+   "ordem": 3,
+   "titulo": "Pacote com hotéis perto da Ponte",
+   "texto": "Ingresso com hospedagem ou cupom próprio por hotel.",
+   "base": "Mercado: hotéis de Floripa vendem a virada em pacote. Dado: nenhuma parceria registrada no painel do Onda."
+  },
+  {
+   "area": "vendas",
+   "ordem": 4,
+   "titulo": "Parcelamento em destaque",
+   "texto": "Mostrar nas artes e nos stories em quantas vezes dá para pagar, se a Ingresse permitir.",
+   "base": "Mercado: festas como o Quai destacam até 12x."
+  },
+  {
+   "area": "marketing",
+   "ordem": 1,
+   "titulo": "Mais vídeos do espaço tomando forma",
+   "texto": "Bastidores da montagem e da vista da Ponte até o dia da festa.",
+   "base": "Já feito: o reel de prévia de 15/12 teve 226 curtidas, cerca de 5 vezes os posts de foto."
+  },
+  {
+   "area": "marketing",
+   "ordem": 2,
+   "titulo": "Impulsionar o que já viralizou",
+   "texto": "Investir nos vídeos mais vistos do TikTok e no reel de prévia.",
+   "base": "Dado: os vídeos alcançam milhares de pessoas com um perfil ainda pequeno."
+  },
+  {
+   "area": "marketing",
+   "ordem": 3,
+   "titulo": "Mais collabs com páginas de Floripa",
+   "texto": "Repetir o formato feito com a Floripa Mil Grau.",
+   "base": "Tendência: o público confia mais em quem já segue do que em anúncio."
+  },
+  {
+   "area": "marketing",
+   "ordem": 4,
+   "titulo": "Remarketing, WhatsApp e e-mail",
+   "texto": "Na reta final, verba em quem já curtiu, comentou ou visitou a Ingresse.",
+   "base": "Tendência: mais da metade dos ingressos sai na última semana."
+  }
+ ],
+ "estrategias_meta": [
+  {
+   "fontes": "Fontes: Instagram do Na Ilha, painel do Onda, Clube NSC, Sympla, Pollstar e Eventbrite. Atualizado em 16/12."
+  }
  ]
 }

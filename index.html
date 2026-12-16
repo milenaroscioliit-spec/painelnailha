@@ -170,22 +170,12 @@ html,body{margin:0;background:#334A5C}.dash-skeleton{}
       <div class="ni-panel" id="acoes-venda" data-embeddable>
         <h2>Para vender mais</h2>
         <div class="ni-gap"><span class="ni-sub" style="margin:0;align-self:center">A partir dos dados do evento e de tendências de mercado.</span><span><b data-draw="semana">—</b>por dia hoje</span><span><b data-draw="meta">—</b>por dia para esgotar</span></div>
-        <ul class="ni-acts">
-          <li><span class="ni-n">1</span><b class="h">Trocar 02/01 e 03/01 por 31/12</b><span class="t">Antes do estorno, oferecer a troca direta para a virada a quem comprou as noites canceladas. <i>Dado: é público que já decidiu ir ao Na Ilha.</i></span></li>
-          <li><span class="ni-n">2</span><b class="h">Grupos no Open Bar, com indicação</b><span class="t">Condição para turmas que compram juntas e cupom para quem indicar amigos. <i>Dado: é o setor com mais lugares livres. Tendência: indicação de quem a pessoa segue pesa mais que anúncio.</i></span></li>
-          <li><span class="ni-n">3</span><b class="h">Virada de lote com data real</b><span class="t">Anunciar o próximo lote com dia marcado e cumprir, sem desconto de última hora. <i>Tendência: mais da metade dos ingressos de shows sai na última semana.</i></span></li>
-          <li><span class="ni-n">4</span><b class="h">Hotéis, pousadas e promoters com cupom</b><span class="t">Cada parceiro com seu código, para medir quem vende. <i>Tendência: o turista decide a virada perto da data, já hospedado.</i></span></li>
-        </ul>
+        <ul class="ni-acts" data-draw="estr_vendas"></ul>
       </div>
       <div class="ni-panel ni-side-panel" id="acoes-marketing" data-embeddable>
         <h2>Para chamar atenção</h2>
-        <ul class="ni-acts" style="margin-top:.9em">
-          <li><span class="ni-n">1</span><b class="h">Impulsionar o que já viralizou</b><span class="t">Investir nos vídeos do TikTok mais vistos e gravar mais no mesmo formato. <i>Dado: os vídeos alcançam milhares de pessoas com um perfil ainda pequeno.</i></span></li>
-          <li><span class="ni-n">2</span><b class="h">Urgência real todo dia</b><span class="t">Contagem regressiva com o Bruno Diegues e a ocupação verdadeira do All Inclusive. <i>Dado: é o setor com maior ocupação.</i></span></li>
-          <li><span class="ni-n">3</span><b class="h">Microinfluenciadores de Floripa</b><span class="t">Convites para criadores locais mostrarem a experiência. <i>Tendência: quase metade do público precisa de uma voz de confiança para decidir.</i></span></li>
-          <li><span class="ni-n">4</span><b class="h">Remarketing, WhatsApp e e-mail</b><span class="t">Na reta final, concentrar verba em quem já demonstrou interesse. <i>Tendência: perto da data, canais diretos convertem mais que alcance.</i></span></li>
-        </ul>
-        <p class="ni-sub" style="margin-top:.8em;color:var(--sand);font-size:.78em">Tendências: Pollstar e Eventbrite (2024), Eventbrite Social Study, Ticket Fairy (2026).</p>
+        <ul class="ni-acts" style="margin-top:.9em" data-draw="estr_marketing"></ul>
+        <p class="ni-sub" style="margin-top:.8em;color:var(--sand);font-size:.78em" data-draw="estr_fontes"></p>
       </div>
     </div>
   </section>
@@ -255,6 +245,22 @@ html,body{margin:0;background:#334A5C}.dash-skeleton{}
   cell('semana', 'ritmo', 'media_ultima_semana');
   dash.draw('meta', (el) => { const d = dash.data('ritmo'); unsk(el, d.status); el.textContent = d.status === 'ok' && d.data[0] ? fmt(metaDia(d.data[0])) : '—'; });
 
+
+  const estr = (area) => (el) => {
+    const d = dash.data('estrategias'); el.replaceChildren();
+    if (d.status !== 'ok') return;
+    d.data.filter((r) => r.area === area).sort((x, y) => x.ordem - y.ordem).slice(0, 4).forEach((r, i) => {
+      const li = document.createElement('li');
+      const n = document.createElement('span'); n.className = 'ni-n'; n.textContent = i + 1;
+      const h = document.createElement('b'); h.className = 'h'; h.textContent = r.titulo;
+      const t = document.createElement('span'); t.className = 't'; t.textContent = r.texto + ' ';
+      const it = document.createElement('i'); it.textContent = r.base || ''; t.appendChild(it);
+      li.append(n, h, t); el.appendChild(li);
+    });
+  };
+  dash.draw('estr_vendas', estr('vendas'));
+  dash.draw('estr_marketing', estr('marketing'));
+  dash.draw('estr_fontes', (el) => { const d = dash.data('estrategias_meta'); el.textContent = d.status === 'ok' && d.data[0] ? d.data[0].fontes : ''; });
   const calcCell = (name, id, f) => dash.draw(name, (el) => { const d = dash.data(id); el.textContent = d.status === 'ok' && d.data != null ? f(d.data) : '—'; });
   calcCell('occ', 'ocupacao_3112', pct);
   calcCell('proj', 'projecao_3112', fmt);
