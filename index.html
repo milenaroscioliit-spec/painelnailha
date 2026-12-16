@@ -61,6 +61,19 @@ html,body{margin:0;background:#334A5C}.dash-skeleton{}
 .ni-kpis div span{display:block;font-family:"Banano","Afacad",sans-serif;font-size:clamp(34px,3.4vw,64px);line-height:1}
 .ni-kpis div em{font-style:normal;color:var(--sand);font-size:.88em}
 .ni-note{color:#5b6a72;font-size:.85em;margin-top:.8em}
+.ni-acts{list-style:none;margin:0;padding:0;display:grid;gap:clamp(8px,.9vw,14px)}
+.ni-acts li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.1em .9em;align-items:start;padding:clamp(5px,.5vw,9px) 0;border-top:1px solid rgba(51,74,92,.15)}
+.ni-acts li:first-child{border-top:0;padding-top:0}
+.ni-acts b.h{display:block;font-size:1.08em;line-height:1.2}
+.ni-acts i{font-size:.9em;opacity:.85}
+.ni-acts span.t{grid-column:2;color:#5b6a72;font-size:.86em;line-height:1.25}
+.ni-side-panel .ni-acts li{border-top-color:rgba(238,233,221,.22)}
+.ni-side-panel .ni-acts span.t{color:var(--sand)}
+.ni-n{font-family:"Banano","Afacad",sans-serif;font-size:1.5em;line-height:1;width:1.4em;color:var(--sage)}
+.ni-side-panel .ni-n{color:var(--paper)}
+.ni-base{font-size:.82em !important;font-style:italic;opacity:.85}
+.ni-gap{display:flex;gap:1.6em;flex-wrap:wrap;margin:0 0 1em;font-size:.95em}
+.ni-gap b{font-family:"Banano","Afacad",sans-serif;font-weight:400;font-size:1.6em;color:var(--slate);margin-right:.2em}
 .ni-tabs{display:flex;gap:10px;padding:0 clamp(16px,2.4vw,44px) clamp(14px,1.6vw,26px);flex-wrap:wrap;align-items:center;position:relative}
 .ni-tab{font:inherit;font-size:.8em;letter-spacing:.12em;text-transform:uppercase;font-weight:600;border:1px solid rgba(238,233,221,.35);background:transparent;color:var(--paper);border-radius:99px;padding:.55em 1.2em;cursor:pointer;min-height:40px}
 .ni-tab.on{background:var(--paper);color:var(--slate);border-color:var(--paper)}
@@ -152,9 +165,35 @@ html,body{margin:0;background:#334A5C}.dash-skeleton{}
     </div>
   </section>
 
+  <section class="ni-view" id="estrategias" hidden>
+    <div class="ni-body">
+      <div class="ni-panel" id="acoes-venda" data-embeddable>
+        <h2>Para vender mais</h2>
+        <div class="ni-gap"><span class="ni-sub" style="margin:0;align-self:center">A partir dos dados do evento e de tendências de mercado.</span><span><b data-draw="semana">—</b>por dia hoje</span><span><b data-draw="meta">—</b>por dia para esgotar</span></div>
+        <ul class="ni-acts">
+          <li><span class="ni-n">1</span><b class="h">Trocar 02/01 e 03/01 por 31/12</b><span class="t">Antes do estorno, oferecer a troca direta para a virada a quem comprou as noites canceladas. <i>Dado: é público que já decidiu ir ao Na Ilha.</i></span></li>
+          <li><span class="ni-n">2</span><b class="h">Grupos no Open Bar, com indicação</b><span class="t">Condição para turmas que compram juntas e cupom para quem indicar amigos. <i>Dado: é o setor com mais lugares livres. Tendência: indicação de quem a pessoa segue pesa mais que anúncio.</i></span></li>
+          <li><span class="ni-n">3</span><b class="h">Virada de lote com data real</b><span class="t">Anunciar o próximo lote com dia marcado e cumprir, sem desconto de última hora. <i>Tendência: mais da metade dos ingressos de shows sai na última semana.</i></span></li>
+          <li><span class="ni-n">4</span><b class="h">Hotéis, pousadas e promoters com cupom</b><span class="t">Cada parceiro com seu código, para medir quem vende. <i>Tendência: o turista decide a virada perto da data, já hospedado.</i></span></li>
+        </ul>
+      </div>
+      <div class="ni-panel ni-side-panel" id="acoes-marketing" data-embeddable>
+        <h2>Para chamar atenção</h2>
+        <ul class="ni-acts" style="margin-top:.9em">
+          <li><span class="ni-n">1</span><b class="h">Impulsionar o que já viralizou</b><span class="t">Investir nos vídeos do TikTok mais vistos e gravar mais no mesmo formato. <i>Dado: os vídeos alcançam milhares de pessoas com um perfil ainda pequeno.</i></span></li>
+          <li><span class="ni-n">2</span><b class="h">Urgência real todo dia</b><span class="t">Contagem regressiva com o Bruno Diegues e a ocupação verdadeira do All Inclusive. <i>Dado: é o setor com maior ocupação.</i></span></li>
+          <li><span class="ni-n">3</span><b class="h">Microinfluenciadores de Floripa</b><span class="t">Convites para criadores locais mostrarem a experiência. <i>Tendência: quase metade do público precisa de uma voz de confiança para decidir.</i></span></li>
+          <li><span class="ni-n">4</span><b class="h">Remarketing, WhatsApp e e-mail</b><span class="t">Na reta final, concentrar verba em quem já demonstrou interesse. <i>Tendência: perto da data, canais diretos convertem mais que alcance.</i></span></li>
+        </ul>
+        <p class="ni-sub" style="margin-top:.8em;color:var(--sand);font-size:.78em">Tendências: Pollstar e Eventbrite (2024), Eventbrite Social Study, Ticket Fairy (2026).</p>
+      </div>
+    </div>
+  </section>
+
   <nav class="ni-tabs" aria-label="Telas">
     <button class="ni-tab on" type="button" data-go="vendas">Vendas</button>
     <button class="ni-tab" type="button" data-go="redes">Redes</button>
+    <button class="ni-tab" type="button" data-go="estrategias">Estratégias</button>
     <span class="ni-pause">As telas passam sozinhas a cada 20 segundos · atualizado <b data-draw="upd">—</b></span>
     <button class="ni-fs" type="button" id="tela-cheia"><span class="ni-fs-on">Tela cheia</span><span class="ni-fs-off" hidden>Sair da tela cheia</span></button>
     <p class="ni-fsmsg" id="tela-cheia-aviso" hidden>O navegador não deixou abrir em tela cheia aqui. Abra o painel numa aba própria e use Ctrl+Cmd+F no Mac ou F11 no Windows.</p>
@@ -336,7 +375,7 @@ html,body{margin:0;background:#334A5C}.dash-skeleton{}
   document.addEventListener('fullscreenchange', () => { fsSync(); window.dispatchEvent(new Event('resize')); });
 
   // rotation between screens
-  const views = ['vendas', 'redes'];
+  const views = ['vendas', 'redes', 'estrategias'];
   let cur = 0, timer = null;
   const show = (i) => {
     cur = (i + views.length) % views.length;
