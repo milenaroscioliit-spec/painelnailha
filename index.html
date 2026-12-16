@@ -180,6 +180,8 @@ html,body{margin:0;background:#334A5C}.dash-skeleton{}
   const pct = (x) => Math.round(x * 100) + '%';
   const row = (id, key, val) => { const d = dash.data(id); return d.status === 'ok' ? d.data.find((r) => String(r[key]) === val) : null; };
   const num = (v) => v == null || v === '' ? null : +v;
+  const metaDia = (m) => { const d = diasRest(); return d > 0 ? Math.ceil(+m.faltam_sold_out / d) : +m.meta_diaria_sold_out; };
+  const diasRest = () => { const p = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo' }).format(new Date()); return Math.max(0, Math.round((Date.parse('2026-12-31') - Date.parse(p)) / 864e5)); };
 
   dash.calc('ocupacao_3112', {
     inputs: ['noites'], title: 'Ocupação 31/12', description: 'Público (vendidos + cortesias) dividido pela capacidade da noite de 31/12.',
@@ -187,7 +189,7 @@ html,body{margin:0;background:#334A5C}.dash-skeleton{}
   });
   dash.calc('projecao_3112', {
     inputs: ['noites', 'ritmo'], title: 'Projeção 31/12 no ritmo atual', description: 'Público de hoje mais a média de vendas da última semana vezes os dias que faltam.',
-    fn: (noites, ritmo) => { const r = noites.find((x) => x.noite === '31/12'); const m = ritmo[0]; return r && m ? Math.min(+r.capacidade, +r.publico + Math.round(+m.media_ultima_semana * +m.dias_restantes)) : null; }
+    fn: (noites, ritmo) => { const r = noites.find((x) => x.noite === '31/12'); const m = ritmo[0]; return r && m ? Math.min(+r.capacidade, +r.publico + Math.round(+m.media_ultima_semana * diasRest())) : null; }
   });
   dash.calc('views_total', {
     inputs: ['tiktok_videos'], title: 'Visualizações no TikTok', description: 'Soma das visualizações dos vídeos lidos no perfil.',
@@ -210,9 +212,9 @@ html,body{margin:0;background:#334A5C}.dash-skeleton{}
   cell('vend', 'noites', 'vendidos', '31/12');
   cell('cort', 'noites', 'cortesias', '31/12');
   cell('falta', 'ritmo', 'faltam_sold_out');
-  cell('dias', 'ritmo', 'dias_restantes');
+  dash.draw('dias', (el) => { unsk(el, 'ok'); el.textContent = fmt(diasRest()); });
   cell('semana', 'ritmo', 'media_ultima_semana');
-  cell('meta', 'ritmo', 'meta_diaria_sold_out');
+  dash.draw('meta', (el) => { const d = dash.data('ritmo'); unsk(el, d.status); el.textContent = d.status === 'ok' && d.data[0] ? fmt(metaDia(d.data[0])) : '—'; });
 
   const calcCell = (name, id, f) => dash.draw(name, (el) => { const d = dash.data(id); el.textContent = d.status === 'ok' && d.data != null ? f(d.data) : '—'; });
   calcCell('occ', 'ocupacao_3112', pct);
@@ -277,7 +279,7 @@ html,body{margin:0;background:#334A5C}.dash-skeleton{}
   dash.draw('daily', (el) => {
     const d = dash.data('vendas_diarias'), r = dash.data('ritmo');
     if (d.status !== 'ok') { el.textContent = d.status === 'error' ? 'Não foi possível carregar as vendas por dia.' : '—'; return; }
-    const ref = r.status === 'ok' && r.data[0] ? +r.data[0].meta_diaria_sold_out : null;
+    const ref = r.status === 'ok' && r.data[0] ? metaDia(r.data[0]) : null;
     const rows = d.data.filter((x) => x.noite === '31/12');
     barChart(el, rows, {
       label: 'Ingressos vendidos por dia para 31/12, com a meta diária para esgotar', x: (v) => v.data, y: (v) => +v.vendidos,
