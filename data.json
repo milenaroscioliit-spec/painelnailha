@@ -280,5 +280,27 @@
   {
    "fontes": "Fontes: Instagram do Na Ilha, painel do Onda, Clube NSC, BlaBlaCar, Pollstar. Atualizado em 16/12."
   }
+ ],
+ "historico": [
+  {
+   "data": "2026-12-15",
+   "vendidos": 773,
+   "cortesias": 94,
+   "publico": 867,
+   "ig_seguidores": null,
+   "tt_seguidores": 83,
+   "tt_curtidas": 1009,
+   "tt_views": 16129
+  },
+  {
+   "data": "2026-12-16",
+   "vendidos": 773,
+   "cortesias": 94,
+   "publico": 867,
+   "ig_seguidores": 13731,
+   "tt_seguidores": 94,
+   "tt_curtidas": 1255,
+   "tt_views": 20488
+  }
  ]
 }

@@ -74,6 +74,17 @@ html,body{margin:0;background:#334A5C}.dash-skeleton{}
 .ni-base{font-size:.82em !important;font-style:italic;opacity:.85}
 .ni-gap{display:flex;gap:1.6em;flex-wrap:wrap;margin:0 0 1em;font-size:.95em}
 .ni-gap b{font-family:"Banano","Afacad",sans-serif;font-weight:400;font-size:1.6em;color:var(--slate);margin-right:.2em}
+.ni-delta{display:inline-flex;align-items:center;gap:.35em;margin-top:.45em;padding:.22em .75em;border-radius:99px;font-weight:600;font-size:.9em;line-height:1.2;background:rgba(238,233,221,.14);color:var(--paper);white-space:nowrap}
+.ni-delta.up{background:#8FC09A;color:#163024}
+.ni-delta.down{background:#D99A86;color:#3a1a12}
+.ni-panel .ni-delta{background:rgba(51,74,92,.1);color:var(--slate)}
+.ni-panel .ni-delta.up{background:#8FC09A;color:#163024}
+.ni-side-panel .ni-delta{background:rgba(238,233,221,.16);color:var(--paper)}
+.ni-side-panel .ni-delta.up{background:#8FC09A;color:#163024}
+.ni-panel .ni-net .ni-delta{background:rgba(238,233,221,.16);color:var(--paper)}
+.ni-panel .ni-net .ni-delta.up{background:#8FC09A;color:#163024}
+.ni-panel .ni-net .ni-delta.down,.ni-panel .ni-delta.down{background:#D99A86;color:#3a1a12}
+.ni-of .ni-delta{margin-top:0;vertical-align:middle}
 .ni-tabs{display:flex;gap:10px;padding:0 clamp(16px,2.4vw,44px) clamp(14px,1.6vw,26px);flex-wrap:wrap;align-items:center;position:relative}
 .ni-tab{font:inherit;font-size:.8em;letter-spacing:.12em;text-transform:uppercase;font-weight:600;border:1px solid rgba(238,233,221,.35);background:transparent;color:var(--paper);border-radius:99px;padding:.55em 1.2em;cursor:pointer;min-height:40px}
 .ni-tab.on{background:var(--paper);color:var(--slate);border-color:var(--paper)}
@@ -112,7 +123,7 @@ html,body{margin:0;background:#334A5C}.dash-skeleton{}
     <div>
       <div class="ni-lbl">Público 31/12 · Bruno Diegues</div>
       <div class="ni-big dash-skeleton" data-source="noites" data-field="publico" data-where="noite=31/12" data-draw="pub">—</div>
-      <div class="ni-of">de <span data-source="noites" data-field="capacidade" data-where="noite=31/12" data-draw="cap">—</span> lugares</div>
+      <div class="ni-of">de <span data-source="noites" data-field="capacidade" data-where="noite=31/12" data-draw="cap">—</span> lugares <span data-draw="d_pub" style="margin-left:.5em"></span></div>
     </div>
     <div>
       <div class="ni-bar" role="img" aria-label="Ocupação da noite de 31/12"><i data-draw="bar"></i></div>
@@ -159,6 +170,7 @@ html,body{margin:0;background:#334A5C}.dash-skeleton{}
       </div>
       <div class="ni-panel ni-side-panel" id="tiktok-views" data-embeddable>
         <h2>TikTok</h2>
+        <div data-draw="d_views" style="margin:-.2em 0 .5em"></div>
         <p class="ni-sub"><b data-source="views_total" data-draw="vtot">—</b> visualizações nos últimos 16 vídeos · média de <b data-source="views_media" data-draw="vmed">—</b> por vídeo</p>
         <div class="ni-chart" data-source="tiktok_videos" data-draw="views"></div>
       </div>
@@ -341,6 +353,21 @@ html,body{margin:0;background:#334A5C}.dash-skeleton{}
     el.querySelectorAll('text').forEach((t) => { t.style.fill = '#e4ebe8'; });
   });
 
+
+  // crescimento de um dia para o outro
+  const hist = () => { const d = dash.data('historico'); return d.status === 'ok' ? [...d.data].sort((a, b) => a.data < b.data ? -1 : 1) : []; };
+  const delta = (field) => { const h = hist().filter((r) => r[field] != null && r[field] !== ''); if (h.length < 2) return null; const a = h.at(-2), b = h.at(-1); return { v: +b[field] - +a[field], de: a.data }; };
+  const pill = (el, field, unit) => {
+    el.replaceChildren(); const x = delta(field); const p = document.createElement('span'); p.className = 'ni-delta';
+    if (!x) { p.textContent = 'crescimento aparece a partir de amanhã'; el.append(p); return; }
+    const dd = x.de.slice(8, 10) + '/' + x.de.slice(5, 7);
+    if (x.v > 0) { p.classList.add('up'); p.textContent = '▲ +' + fmt(x.v) + ' ' + unit + ' desde ' + dd; }
+    else if (x.v < 0) { p.classList.add('down'); p.textContent = '▼ ' + fmt(x.v) + ' ' + unit + ' desde ' + dd; }
+    else { p.textContent = '= sem mudança desde ' + dd; }
+    el.append(p);
+  };
+  dash.draw('d_pub', (el) => pill(el, 'publico', 'pessoas'));
+  dash.draw('d_views', (el) => pill(el, 'tt_views', 'visualizações'));
   dash.draw('nets', (el) => {
     const d = dash.data('redes');
     el.replaceChildren();
@@ -354,7 +381,8 @@ html,body{margin:0;background:#334A5C}.dash-skeleton{}
       add(r.seguidores_texto || fmt(num(r.seguidores)), 'seguidores_texto', 'seguidores');
       add(fmt(num(r.conteudos)), 'conteudos', r.conteudos_rotulo);
       if (num(r.curtidas) != null) add(fmt(num(r.curtidas)), 'curtidas', 'curtidas no perfil');
-      c.append(h, k); el.append(c);
+      const f = r.rede === 'Instagram' ? 'ig_seguidores' : 'tt_seguidores'; const dv = document.createElement('div'); pill(dv, f, 'seguidores');
+      c.append(h, k, dv); el.append(c);
     });
   });
 
