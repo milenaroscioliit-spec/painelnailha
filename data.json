@@ -229,44 +229,44 @@
   {
    "area": "vendas",
    "ordem": 2,
-   "titulo": "Entrar em clube de vantagens",
-   "texto": "Oferta só para associados, limitada ao Open Bar e com prazo curto.",
-   "base": "Mercado: o Clube NSC divulga 18 réveillons de SC, e o Na Ilha não está na lista."
+   "titulo": "Voltar ao Clube NSC com o novo nome",
+   "texto": "Pedir a inclusão como Na Ilha, o antigo Réveillon Mágico.",
+   "base": "Já feito: o Réveillon Mágico estava no Clube NSC no ano passado. O Na Ilha não está na lista."
   },
   {
    "area": "vendas",
    "ordem": 3,
-   "titulo": "Pacote com hotéis perto da Ponte",
-   "texto": "Ingresso com hospedagem ou cupom próprio por hotel.",
-   "base": "Mercado: hotéis de Floripa vendem a virada em pacote. Dado: nenhuma parceria registrada no painel do Onda."
+   "titulo": "Anúncio para quem busca o nome antigo",
+   "texto": "Anúncio no Google para buscas por Réveillon Mágico levando à Ingresse do Na Ilha.",
+   "base": "Dado: guias como BlaBlaCar ainda listam o Réveillon Mágico no Parque Náutico."
   },
   {
    "area": "vendas",
    "ordem": 4,
-   "titulo": "Parcelamento em destaque",
-   "texto": "Mostrar nas artes e nos stories em quantas vezes dá para pagar, se a Ingresse permitir.",
-   "base": "Mercado: festas como o Quai destacam até 12x."
+   "titulo": "Atualizar guias e portais",
+   "texto": "Pedir a NSC, Guia da Semana e BlaBlaCar a troca do nome nas listas de réveillon.",
+   "base": "Dado: quem procura o evento antigo acha a informação sem o Na Ilha."
   },
   {
    "area": "marketing",
    "ordem": 1,
-   "titulo": "Mais vídeos do espaço tomando forma",
-   "texto": "Bastidores da montagem e da vista da Ponte até o dia da festa.",
-   "base": "Já feito: o reel de prévia de 15/12 teve 226 curtidas, cerca de 5 vezes os posts de foto."
+   "titulo": "Na Ilha, o antigo Réveillon Mágico",
+   "texto": "Usar a frase em toda peça, bio, anúncio e na Ingresse até a virada.",
+   "base": "Dado: quem conhecia o nome antigo ainda não sabe da mudança."
   },
   {
    "area": "marketing",
    "ordem": 2,
-   "titulo": "Impulsionar o que já viralizou",
-   "texto": "Investir nos vídeos mais vistos do TikTok e no reel de prévia.",
-   "base": "Dado: os vídeos alcançam milhares de pessoas com um perfil ainda pequeno."
+   "titulo": "Mesmo lugar, novo nome",
+   "texto": "Vídeo mostrando que a virada segue no Parque Náutico, com a vista da Ponte.",
+   "base": "Já feito: o reel de prévia de 15/12 teve 226 curtidas, 5 vezes os posts de foto."
   },
   {
    "area": "marketing",
    "ordem": 3,
-   "titulo": "Mais collabs com páginas de Floripa",
-   "texto": "Repetir o formato feito com a Floripa Mil Grau.",
-   "base": "Tendência: o público confia mais em quem já segue do que em anúncio."
+   "titulo": "Avisar nos canais do Réveillon Mágico",
+   "texto": "Post e bio nos perfis antigos, se existirem, apontando para o @nailhareveillon.",
+   "base": "Tendência: o público confia mais em quem já segue."
   },
   {
    "area": "marketing",
@@ -278,7 +278,7 @@
  ],
  "estrategias_meta": [
   {
-   "fontes": "Fontes: Instagram do Na Ilha, painel do Onda, Clube NSC, Sympla, Pollstar e Eventbrite. Atualizado em 16/12."
+   "fontes": "Fontes: Instagram do Na Ilha, painel do Onda, Clube NSC, BlaBlaCar, Pollstar. Atualizado em 16/12."
   }
  ]
 }
