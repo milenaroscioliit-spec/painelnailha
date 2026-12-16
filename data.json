@@ -222,9 +222,9 @@
   {
    "area": "vendas",
    "ordem": 1,
-   "titulo": "Mesa reservada para grupos no Open Bar",
-   "texto": "Turmas que compram juntas ganham mesa reservada, com reserva pelo WhatsApp.",
-   "base": "Mercado: é assim que o Réveillon Quai vende grupos. Dado: Open Bar tem mais lugares livres."
+   "titulo": "E-mail para quem foi ao Réveillon Mágico",
+   "texto": "Avisar quem comprou no ano passado que o Réveillon Mágico agora é o Na Ilha.",
+   "base": "Dado: é uma base que já conhece a festa e já comprou ingresso uma vez."
   },
   {
    "area": "vendas",
