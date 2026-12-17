@@ -115,107 +115,107 @@
   {
    "rede": "Instagram",
    "perfil": "@nailhareveillon",
-   "seguidores": 13731,
-   "seguidores_texto": "13,7 mil",
-   "conteudos": 72,
+   "seguidores": 13775,
+   "seguidores_texto": "13,8 mil",
+   "conteudos": 75,
    "conteudos_rotulo": "posts",
    "curtidas": null
   },
   {
    "rede": "TikTok",
    "perfil": "@nailhareveillon",
-   "seguidores": 94,
-   "seguidores_texto": "94",
+   "seguidores": 103,
+   "seguidores_texto": "103",
    "conteudos": 16,
    "conteudos_rotulo": "vídeos",
-   "curtidas": 1255
+   "curtidas": 1385
   }
  ],
  "tiktok_videos": [
   {
    "ordem": 1,
    "video": "Vídeo 1",
-   "visualizacoes": 2882
+   "visualizacoes": 122
   },
   {
    "ordem": 2,
    "video": "Vídeo 2",
-   "visualizacoes": 852
+   "visualizacoes": 187
   },
   {
    "ordem": 3,
    "video": "Vídeo 3",
-   "visualizacoes": 197
+   "visualizacoes": 76
   },
   {
    "ordem": 4,
    "video": "Vídeo 4",
-   "visualizacoes": 5821
+   "visualizacoes": 3928
   },
   {
    "ordem": 5,
    "video": "Vídeo 5",
-   "visualizacoes": 4220
+   "visualizacoes": 999
   },
   {
    "ordem": 6,
    "video": "Vídeo 6",
-   "visualizacoes": 229
+   "visualizacoes": 211
   },
   {
    "ordem": 7,
    "video": "Vídeo 7",
-   "visualizacoes": 388
+   "visualizacoes": 6512
   },
   {
    "ordem": 8,
    "video": "Vídeo 8",
-   "visualizacoes": 638
+   "visualizacoes": 4754
   },
   {
    "ordem": 9,
    "video": "Vídeo 9",
-   "visualizacoes": 287
+   "visualizacoes": 241
   },
   {
    "ordem": 10,
    "video": "Vídeo 10",
-   "visualizacoes": 3336
+   "visualizacoes": 440
   },
   {
    "ordem": 11,
    "video": "Vídeo 11",
-   "visualizacoes": 202
+   "visualizacoes": 641
   },
   {
    "ordem": 12,
    "video": "Vídeo 12",
-   "visualizacoes": 381
+   "visualizacoes": 293
   },
   {
    "ordem": 13,
    "video": "Vídeo 13",
-   "visualizacoes": 558
+   "visualizacoes": 3573
   },
   {
    "ordem": 14,
    "video": "Vídeo 14",
-   "visualizacoes": 118
+   "visualizacoes": 204
   },
   {
    "ordem": 15,
    "video": "Vídeo 15",
-   "visualizacoes": 308
+   "visualizacoes": 383
   },
   {
    "ordem": 16,
    "video": "Vídeo 16",
-   "visualizacoes": 71
+   "visualizacoes": 562
   }
  ],
  "meta": [
   {
-   "atualizado": "2026-12-16T16:20:00-03:00"
+   "atualizado": "2026-12-17T10:33:00-03:00"
   }
  ],
  "estrategias": [
