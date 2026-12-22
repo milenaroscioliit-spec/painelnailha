@@ -4,9 +4,9 @@
    "noite": "31/12",
    "data": "2026-12-31",
    "atracao": "Bruno Diegues",
-   "vendidos": 773,
-   "cortesias": 94,
-   "publico": 867,
+   "vendidos": 1047,
+   "cortesias": 99,
+   "publico": 1146,
    "capacidade": 2500,
    "status": "À venda"
   }
@@ -16,48 +16,18 @@
    "noite": "31/12",
    "setor": "Open Bar",
    "capacidade": 2000,
-   "vendidos": 476,
-   "cortesias": 71
+   "vendidos": 637,
+   "cortesias": 73
   },
   {
    "noite": "31/12",
    "setor": "All Inclusive",
    "capacidade": 500,
-   "vendidos": 297,
-   "cortesias": 23
+   "vendidos": 410,
+   "cortesias": 26
   }
  ],
  "vendas_diarias": [
-  {
-   "noite": "31/12",
-   "data": "2026-12-01",
-   "vendidos": 8
-  },
-  {
-   "noite": "31/12",
-   "data": "2026-12-02",
-   "vendidos": 16
-  },
-  {
-   "noite": "31/12",
-   "data": "2026-12-03",
-   "vendidos": 31
-  },
-  {
-   "noite": "31/12",
-   "data": "2026-12-04",
-   "vendidos": 30
-  },
-  {
-   "noite": "31/12",
-   "data": "2026-12-05",
-   "vendidos": 8
-  },
-  {
-   "noite": "31/12",
-   "data": "2026-12-06",
-   "vendidos": 25
-  },
   {
    "noite": "31/12",
    "data": "2026-12-07",
@@ -71,7 +41,7 @@
   {
    "noite": "31/12",
    "data": "2026-12-09",
-   "vendidos": 26
+   "vendidos": 25
   },
   {
    "noite": "31/12",
@@ -97,125 +67,155 @@
    "noite": "31/12",
    "data": "2026-12-14",
    "vendidos": 16
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-15",
+   "vendidos": 40
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-16",
+   "vendidos": 52
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-17",
+   "vendidos": 90
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-18",
+   "vendidos": 64
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-19",
+   "vendidos": 25
+  },
+  {
+   "noite": "31/12",
+   "data": "2026-12-20",
+   "vendidos": 16
   }
  ],
  "ritmo": [
   {
    "noite": "31/12",
-   "dias_venda": 96,
-   "media_diaria_total": 8,
-   "media_ultima_semana": 19,
-   "dias_restantes": 15,
+   "dias_venda": 102,
+   "media_diaria_total": 10,
+   "media_ultima_semana": 43,
+   "dias_restantes": 9,
    "meta_sold_out": 2500,
-   "faltam_sold_out": 1633,
-   "meta_diaria_sold_out": 109
+   "faltam_sold_out": 1354,
+   "meta_diaria_sold_out": 151
   }
  ],
  "redes": [
   {
    "rede": "Instagram",
    "perfil": "@nailhareveillon",
-   "seguidores": 13775,
-   "seguidores_texto": "13,8 mil",
-   "conteudos": 75,
+   "seguidores": 13987,
+   "seguidores_texto": "14,0 mil",
+   "conteudos": 87,
    "conteudos_rotulo": "posts",
    "curtidas": null
   },
   {
    "rede": "TikTok",
    "perfil": "@nailhareveillon",
-   "seguidores": 103,
-   "seguidores_texto": "103",
+   "seguidores": 126,
+   "seguidores_texto": "126",
    "conteudos": 16,
    "conteudos_rotulo": "vídeos",
-   "curtidas": 1385
+   "curtidas": 2076
   }
  ],
  "tiktok_videos": [
   {
    "ordem": 1,
    "video": "Vídeo 1",
-   "visualizacoes": 122
+   "visualizacoes": 609
   },
   {
    "ordem": 2,
    "video": "Vídeo 2",
-   "visualizacoes": 187
+   "visualizacoes": 7721
   },
   {
    "ordem": 3,
    "video": "Vídeo 3",
-   "visualizacoes": 76
+   "visualizacoes": 10300
   },
   {
    "ordem": 4,
    "video": "Vídeo 4",
-   "visualizacoes": 3928
+   "visualizacoes": 446
   },
   {
    "ordem": 5,
    "video": "Vídeo 5",
-   "visualizacoes": 999
+   "visualizacoes": 440
   },
   {
    "ordem": 6,
    "video": "Vídeo 6",
-   "visualizacoes": 211
+   "visualizacoes": 626
   },
   {
    "ordem": 7,
    "video": "Vídeo 7",
-   "visualizacoes": 6512
+   "visualizacoes": 226
   },
   {
    "ordem": 8,
    "video": "Vídeo 8",
-   "visualizacoes": 4754
+   "visualizacoes": 420
   },
   {
    "ordem": 9,
    "video": "Vídeo 9",
-   "visualizacoes": 241
+   "visualizacoes": 1787
   },
   {
    "ordem": 10,
    "video": "Vídeo 10",
-   "visualizacoes": 440
+   "visualizacoes": 219
   },
   {
    "ordem": 11,
    "video": "Vídeo 11",
-   "visualizacoes": 641
+   "visualizacoes": 5948
   },
   {
    "ordem": 12,
    "video": "Vídeo 12",
-   "visualizacoes": 293
+   "visualizacoes": 1893
   },
   {
    "ordem": 13,
    "video": "Vídeo 13",
-   "visualizacoes": 3573
+   "visualizacoes": 257
   },
   {
    "ordem": 14,
    "video": "Vídeo 14",
-   "visualizacoes": 204
+   "visualizacoes": 274
   },
   {
    "ordem": 15,
    "video": "Vídeo 15",
-   "visualizacoes": 383
+   "visualizacoes": 529
   },
   {
    "ordem": 16,
    "video": "Vídeo 16",
-   "visualizacoes": 562
+   "visualizacoes": 682
   }
  ],
  "meta": [
   {
-   "atualizado": "2026-12-17T10:33:00-03:00"
+   "atualizado": "2026-12-22T11:20:00-03:00"
   }
  ],
  "estrategias": [
@@ -229,56 +229,56 @@
   {
    "area": "vendas",
    "ordem": 2,
-   "titulo": "Capturar quem busca o nome antigo",
-   "texto": "Anúncio no Google para essa busca mostrando só o Na Ilha, sem citar o nome antigo.",
-   "base": "Dado: guias como BlaBlaCar ainda listam o Réveillon Mágico no Parque Náutico."
+   "titulo": "Últimos 64 lugares do All Inclusive",
+   "texto": "Anunciar a escassez real do All Inclusive e oferecer o Open Bar a quem perder.",
+   "base": "Dado: All Inclusive tem 436 de 500 lugares ocupados; Open Bar, 710 de 2.000."
   },
   {
    "area": "vendas",
    "ordem": 3,
-   "titulo": "Entrar no Clube NSC como Na Ilha",
-   "texto": "Pedir a inclusão do Na Ilha na lista de réveillons com desconto para sócios.",
-   "base": "Já feito: a festa do ano passado estava no Clube NSC. O Na Ilha não está na lista."
+   "titulo": "Pontos de venda com cupom",
+   "texto": "Bares, hotéis e pousadas do Centro e da Beira-Mar vendendo com cupom próprio.",
+   "base": "Dado: a aba Parcerias do painel do Onda está sem nenhuma parceria registrada."
   },
   {
    "area": "vendas",
    "ordem": 4,
-   "titulo": "Cadastrar o Na Ilha nos guias",
-   "texto": "Enviar o Na Ilha para NSC, Guia da Semana e BlaBlaCar nas listas de réveillon.",
-   "base": "Dado: hoje esses guias mostram só o nome antigo no Parque Náutico."
+   "titulo": "Concierges de hotéis de Floripa",
+   "texto": "Levar o Na Ilha aos concierges para indicar aos turistas sem plano de virada.",
+   "base": "Mercado: hotéis como o Slaviero Ingleses vendem festa de virada aos hóspedes."
   },
   {
    "area": "marketing",
    "ordem": 1,
-   "titulo": "Dar história própria ao Na Ilha",
-   "texto": "Vídeos do que é novo: Wellness, gastronomia da Área Premium e Bruno Diegues.",
-   "base": "Já feito: o reel de prévia de 15/12 teve 226 curtidas, 5 vezes os posts de foto."
+   "titulo": "Mais reels da vista da virada",
+   "texto": "Um reel por dia até 31/12 com a vista do parque, palco e fogos, com link.",
+   "base": "Já feito: reels de 15 e 16/12 tiveram 269 e 268 curtidas; posts de promo, 14 a 44."
   },
   {
    "area": "marketing",
    "ordem": 2,
-   "titulo": "Impulsionar o que já viralizou",
-   "texto": "Investir nos vídeos mais vistos do TikTok e no reel de prévia.",
-   "base": "Dado: os vídeos alcançam milhares de pessoas com um perfil ainda pequeno."
+   "titulo": "Impulsionar o vídeo de 10,3 mil views",
+   "texto": "Pôr verba no vídeo mais visto do TikTok e no reel de prévia, com link de compra.",
+   "base": "Dado: um vídeo do TikTok passou de 10,3 mil visualizações com só 126 seguidores."
   },
   {
    "area": "marketing",
    "ordem": 3,
-   "titulo": "Vozes de confiança de Floripa",
-   "texto": "Mais collabs como a da Floripa Mil Grau, para a marca nova ganhar indicação.",
-   "base": "Tendência: o público confia mais em quem já segue do que em anúncio."
+   "titulo": "Contagem regressiva com escassez",
+   "texto": "Stories diários com dias que faltam e o setor que está acabando.",
+   "base": "Mercado: Quai 58 e Sublime Shey reforçam ingressos limitados na reta final."
   },
   {
    "area": "marketing",
    "ordem": 4,
-   "titulo": "Remarketing, WhatsApp e e-mail",
-   "texto": "Na reta final, verba em quem já curtiu, comentou ou visitou a Ingresse.",
-   "base": "Tendência: mais da metade dos ingressos sai na última semana."
+   "titulo": "Collab no perfil do Bruno Diegues",
+   "texto": "Post em collab com convite do próprio Bruno, no perfil dele e no do Na Ilha.",
+   "base": "Já feito: o post do Bruno no perfil do Na Ilha teve 36 curtidas, abaixo dos reels."
   }
  ],
  "estrategias_meta": [
   {
-   "fontes": "Fontes: Instagram do Na Ilha, painel do Onda, Clube NSC, BlaBlaCar, Pollstar. Atualizado em 16/12."
+   "fontes": "Fontes: redes do Na Ilha, painel do Onda, Sympla (Quai, Shey), NSC Total. Atualizado em 22/12."
   }
  ],
  "historico": [
@@ -301,6 +301,26 @@
    "tt_seguidores": 94,
    "tt_curtidas": 1255,
    "tt_views": 20488
+  },
+  {
+   "data": "2026-12-18",
+   "vendidos": 773,
+   "cortesias": 94,
+   "publico": 867,
+   "ig_seguidores": 13827,
+   "tt_seguidores": 104,
+   "tt_curtidas": 1536,
+   "tt_views": null
+  },
+  {
+   "data": "2026-12-22",
+   "vendidos": 1047,
+   "cortesias": 99,
+   "publico": 1146,
+   "ig_seguidores": 13987,
+   "tt_seguidores": 126,
+   "tt_curtidas": 2076,
+   "tt_views": 32377
   }
  ]
 }
