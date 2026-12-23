@@ -105,117 +105,207 @@
    "dias_venda": 102,
    "media_diaria_total": 10,
    "media_ultima_semana": 43,
-   "dias_restantes": 9,
+   "dias_restantes": 8,
    "meta_sold_out": 2500,
    "faltam_sold_out": 1354,
-   "meta_diaria_sold_out": 151
+   "meta_diaria_sold_out": 170
   }
  ],
  "redes": [
   {
    "rede": "Instagram",
    "perfil": "@nailhareveillon",
-   "seguidores": 13987,
+   "seguidores": 14040,
    "seguidores_texto": "14,0 mil",
-   "conteudos": 87,
+   "conteudos": 94,
    "conteudos_rotulo": "posts",
    "curtidas": null
   },
   {
    "rede": "TikTok",
    "perfil": "@nailhareveillon",
-   "seguidores": 126,
-   "seguidores_texto": "126",
-   "conteudos": 16,
+   "seguidores": 133,
+   "seguidores_texto": "133",
+   "conteudos": 34,
    "conteudos_rotulo": "vídeos",
-   "curtidas": 2076
+   "curtidas": 2136
   }
  ],
  "tiktok_videos": [
   {
    "ordem": 1,
    "video": "Vídeo 1",
-   "visualizacoes": 609
+   "visualizacoes": 775
   },
   {
    "ordem": 2,
    "video": "Vídeo 2",
-   "visualizacoes": 7721
+   "visualizacoes": 8043
   },
   {
    "ordem": 3,
    "video": "Vídeo 3",
-   "visualizacoes": 10300
+   "visualizacoes": 10700
   },
   {
    "ordem": 4,
    "video": "Vídeo 4",
-   "visualizacoes": 446
+   "visualizacoes": 500
   },
   {
    "ordem": 5,
    "video": "Vídeo 5",
-   "visualizacoes": 440
+   "visualizacoes": 453
   },
   {
    "ordem": 6,
    "video": "Vídeo 6",
-   "visualizacoes": 626
+   "visualizacoes": 663
   },
   {
    "ordem": 7,
    "video": "Vídeo 7",
-   "visualizacoes": 226
+   "visualizacoes": 233
   },
   {
    "ordem": 8,
    "video": "Vídeo 8",
-   "visualizacoes": 420
+   "visualizacoes": 426
   },
   {
    "ordem": 9,
    "video": "Vídeo 9",
-   "visualizacoes": 1787
+   "visualizacoes": 1981
   },
   {
    "ordem": 10,
    "video": "Vídeo 10",
-   "visualizacoes": 219
+   "visualizacoes": 255
   },
   {
    "ordem": 11,
    "video": "Vídeo 11",
-   "visualizacoes": 5948
+   "visualizacoes": 6210
   },
   {
    "ordem": 12,
    "video": "Vídeo 12",
-   "visualizacoes": 1893
+   "visualizacoes": 2050
   },
   {
    "ordem": 13,
    "video": "Vídeo 13",
-   "visualizacoes": 257
+   "visualizacoes": 260
   },
   {
    "ordem": 14,
    "video": "Vídeo 14",
-   "visualizacoes": 274
+   "visualizacoes": 277
   },
   {
    "ordem": 15,
    "video": "Vídeo 15",
-   "visualizacoes": 529
+   "visualizacoes": 547
   },
   {
    "ordem": 16,
    "video": "Vídeo 16",
-   "visualizacoes": 682
+   "visualizacoes": 687
+  },
+  {
+   "ordem": 17,
+   "video": "Vídeo 17",
+   "visualizacoes": 328
+  },
+  {
+   "ordem": 18,
+   "video": "Vídeo 18",
+   "visualizacoes": 4210
+  },
+  {
+   "ordem": 19,
+   "video": "Vídeo 19",
+   "visualizacoes": 215
+  },
+  {
+   "ordem": 20,
+   "video": "Vídeo 20",
+   "visualizacoes": 416
+  },
+  {
+   "ordem": 21,
+   "video": "Vídeo 21",
+   "visualizacoes": 593
+  },
+  {
+   "ordem": 22,
+   "video": "Vídeo 22",
+   "visualizacoes": 127
+  },
+  {
+   "ordem": 23,
+   "video": "Vídeo 23",
+   "visualizacoes": 342
+  },
+  {
+   "ordem": 24,
+   "video": "Vídeo 24",
+   "visualizacoes": 78
+  },
+  {
+   "ordem": 25,
+   "video": "Vídeo 25",
+   "visualizacoes": 1818
+  },
+  {
+   "ordem": 26,
+   "video": "Vídeo 26",
+   "visualizacoes": 1174
+  },
+  {
+   "ordem": 27,
+   "video": "Vídeo 27",
+   "visualizacoes": 90
+  },
+  {
+   "ordem": 28,
+   "video": "Vídeo 28",
+   "visualizacoes": 724
+  },
+  {
+   "ordem": 29,
+   "video": "Vídeo 29",
+   "visualizacoes": 334
+  },
+  {
+   "ordem": 30,
+   "video": "Vídeo 30",
+   "visualizacoes": 192
+  },
+  {
+   "ordem": 31,
+   "video": "Vídeo 31",
+   "visualizacoes": 902
+  },
+  {
+   "ordem": 32,
+   "video": "Vídeo 32",
+   "visualizacoes": 495
+  },
+  {
+   "ordem": 33,
+   "video": "Vídeo 33",
+   "visualizacoes": 598
+  },
+  {
+   "ordem": 34,
+   "video": "Vídeo 34",
+   "visualizacoes": 521
   }
  ],
  "meta": [
   {
-   "atualizado": "2026-12-22T11:20:00-03:00"
+   "atualizado": "2026-12-23T10:35:00-03:00"
   }
  ],
  "estrategias": [
@@ -229,56 +319,56 @@
   {
    "area": "vendas",
    "ordem": 2,
-   "titulo": "Últimos 64 lugares do All Inclusive",
-   "texto": "Anunciar a escassez real do All Inclusive e oferecer o Open Bar a quem perder.",
+   "titulo": "All Inclusive: só 64 lugares",
+   "texto": "Anunciar a escassez real do All Inclusive e levar quem perder para o Open Bar.",
    "base": "Dado: All Inclusive tem 436 de 500 lugares ocupados; Open Bar, 710 de 2.000."
   },
   {
    "area": "vendas",
    "ordem": 3,
-   "titulo": "Pontos de venda com cupom",
-   "texto": "Bares, hotéis e pousadas do Centro e da Beira-Mar vendendo com cupom próprio.",
-   "base": "Dado: a aba Parcerias do painel do Onda está sem nenhuma parceria registrada."
+   "titulo": "Cupom próprio nos stories do @floripa",
+   "texto": "Pedir stories do @floripa com link e cupom exclusivo para medir as vendas.",
+   "base": "Já feito: em 22/12 o @floripa postou que a virada dele é no Na Ilha."
   },
   {
    "area": "vendas",
    "ordem": 4,
-   "titulo": "Concierges de hotéis de Floripa",
-   "texto": "Levar o Na Ilha aos concierges para indicar aos turistas sem plano de virada.",
-   "base": "Mercado: hotéis como o Slaviero Ingleses vendem festa de virada aos hóspedes."
+   "titulo": "Anunciar a data do último lote",
+   "texto": "Avisar com 48 h a virada para o lote final, com contagem nos stories.",
+   "base": "Mercado: o Réveillon Celebration anunciou virada de lote a menos de 10 dias."
   },
   {
    "area": "marketing",
    "ordem": 1,
-   "titulo": "Mais reels da vista da virada",
-   "texto": "Um reel por dia até 31/12 com a vista do parque, palco e fogos, com link.",
-   "base": "Já feito: reels de 15 e 16/12 tiveram 269 e 268 curtidas; posts de promo, 14 a 44."
+   "titulo": "Reel de contagem regressiva diário",
+   "texto": "Repetir o reel 'Faltam X dias' todo dia até 31/12, com a vista e o link.",
+   "base": "Já feito: o reel 'Faltam 10 dias' de 22/12 teve 183 curtidas e 70 comentários."
   },
   {
    "area": "marketing",
    "ordem": 2,
-   "titulo": "Impulsionar o vídeo de 10,3 mil views",
-   "texto": "Pôr verba no vídeo mais visto do TikTok e no reel de prévia, com link de compra.",
-   "base": "Dado: um vídeo do TikTok passou de 10,3 mil visualizações com só 126 seguidores."
+   "titulo": "Reels da vista como anúncio",
+   "texto": "Usar os 2 reels da vista da ponte como anúncio com link de compra até 31/12.",
+   "base": "Já feito: reels da vista de 15 e 16/12 tiveram 277 e 272 curtidas, os maiores."
   },
   {
    "area": "marketing",
    "ordem": 3,
-   "titulo": "Contagem regressiva com escassez",
-   "texto": "Stories diários com dias que faltam e o setor que está acabando.",
-   "base": "Mercado: Quai 58 e Sublime Shey reforçam ingressos limitados na reta final."
+   "titulo": "Novo TikTok no formato do campeão",
+   "texto": "Gravar 2 vídeos no mesmo formato do vídeo mais visto, com chamada de compra.",
+   "base": "Dado: um vídeo do TikTok tem 10,7 mil views; o perfil tem só 133 seguidores."
   },
   {
    "area": "marketing",
    "ordem": 4,
-   "titulo": "Collab no perfil do Bruno Diegues",
-   "texto": "Post em collab com convite do próprio Bruno, no perfil dele e no do Na Ilha.",
-   "base": "Já feito: o post do Bruno no perfil do Na Ilha teve 36 curtidas, abaixo dos reels."
+   "titulo": "Entrar nas listas de festas do NSC",
+   "texto": "Pedir inclusão do Na Ilha nas listas de réveillon do NSC Total e Clube NSC.",
+   "base": "Mercado: o NSC Total publica listas de festas de virada com desconto do Clube NSC."
   }
  ],
  "estrategias_meta": [
   {
-   "fontes": "Fontes: redes do Na Ilha, painel do Onda, Sympla (Quai, Shey), NSC Total. Atualizado em 22/12."
+   "fontes": "Fontes: redes do Na Ilha, @floripa, NSC Total, Sympla, Tribuna do Sertão. Atualizado em 23/12."
   }
  ],
  "historico": [
@@ -321,6 +411,16 @@
    "tt_seguidores": 126,
    "tt_curtidas": 2076,
    "tt_views": 32377
+  },
+  {
+   "data": "2026-12-23",
+   "vendidos": 1047,
+   "cortesias": 99,
+   "publico": 1146,
+   "ig_seguidores": 14040,
+   "tt_seguidores": 133,
+   "tt_curtidas": 2136,
+   "tt_views": 47217
   }
  ]
 }
