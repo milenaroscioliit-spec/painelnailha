@@ -105,62 +105,62 @@
    "dias_venda": 102,
    "media_diaria_total": 10,
    "media_ultima_semana": 43,
-   "dias_restantes": 8,
+   "dias_restantes": 7,
    "meta_sold_out": 2500,
    "faltam_sold_out": 1354,
-   "meta_diaria_sold_out": 170
+   "meta_diaria_sold_out": 194
   }
  ],
  "redes": [
   {
    "rede": "Instagram",
    "perfil": "@nailhareveillon",
-   "seguidores": 14040,
-   "seguidores_texto": "14,0 mil",
-   "conteudos": 94,
+   "seguidores": 14152,
+   "seguidores_texto": "14,2 mil",
+   "conteudos": 101,
    "conteudos_rotulo": "posts",
    "curtidas": null
   },
   {
    "rede": "TikTok",
    "perfil": "@nailhareveillon",
-   "seguidores": 133,
-   "seguidores_texto": "133",
+   "seguidores": 136,
+   "seguidores_texto": "136",
    "conteudos": 34,
    "conteudos_rotulo": "vídeos",
-   "curtidas": 2136
+   "curtidas": 2214
   }
  ],
  "tiktok_videos": [
   {
    "ordem": 1,
    "video": "Vídeo 1",
-   "visualizacoes": 775
+   "visualizacoes": 903
   },
   {
    "ordem": 2,
    "video": "Vídeo 2",
-   "visualizacoes": 8043
+   "visualizacoes": 8468
   },
   {
    "ordem": 3,
    "video": "Vídeo 3",
-   "visualizacoes": 10700
+   "visualizacoes": 11100
   },
   {
    "ordem": 4,
    "video": "Vídeo 4",
-   "visualizacoes": 500
+   "visualizacoes": 523
   },
   {
    "ordem": 5,
    "video": "Vídeo 5",
-   "visualizacoes": 453
+   "visualizacoes": 456
   },
   {
    "ordem": 6,
    "video": "Vídeo 6",
-   "visualizacoes": 663
+   "visualizacoes": 693
   },
   {
    "ordem": 7,
@@ -170,27 +170,27 @@
   {
    "ordem": 8,
    "video": "Vídeo 8",
-   "visualizacoes": 426
+   "visualizacoes": 428
   },
   {
    "ordem": 9,
    "video": "Vídeo 9",
-   "visualizacoes": 1981
+   "visualizacoes": 2246
   },
   {
    "ordem": 10,
    "video": "Vídeo 10",
-   "visualizacoes": 255
+   "visualizacoes": 261
   },
   {
    "ordem": 11,
    "video": "Vídeo 11",
-   "visualizacoes": 6210
+   "visualizacoes": 6406
   },
   {
    "ordem": 12,
    "video": "Vídeo 12",
-   "visualizacoes": 2050
+   "visualizacoes": 2179
   },
   {
    "ordem": 13,
@@ -200,37 +200,37 @@
   {
    "ordem": 14,
    "video": "Vídeo 14",
-   "visualizacoes": 277
+   "visualizacoes": 278
   },
   {
    "ordem": 15,
    "video": "Vídeo 15",
-   "visualizacoes": 547
+   "visualizacoes": 557
   },
   {
    "ordem": 16,
    "video": "Vídeo 16",
-   "visualizacoes": 687
+   "visualizacoes": 688
   },
   {
    "ordem": 17,
    "video": "Vídeo 17",
-   "visualizacoes": 328
+   "visualizacoes": 334
   },
   {
    "ordem": 18,
    "video": "Vídeo 18",
-   "visualizacoes": 4210
+   "visualizacoes": 4243
   },
   {
    "ordem": 19,
    "video": "Vídeo 19",
-   "visualizacoes": 215
+   "visualizacoes": 216
   },
   {
    "ordem": 20,
    "video": "Vídeo 20",
-   "visualizacoes": 416
+   "visualizacoes": 422
   },
   {
    "ordem": 21,
@@ -255,12 +255,12 @@
   {
    "ordem": 25,
    "video": "Vídeo 25",
-   "visualizacoes": 1818
+   "visualizacoes": 1872
   },
   {
    "ordem": 26,
    "video": "Vídeo 26",
-   "visualizacoes": 1174
+   "visualizacoes": 1200
   },
   {
    "ordem": 27,
@@ -270,7 +270,7 @@
   {
    "ordem": 28,
    "video": "Vídeo 28",
-   "visualizacoes": 724
+   "visualizacoes": 727
   },
   {
    "ordem": 29,
@@ -285,7 +285,7 @@
   {
    "ordem": 31,
    "video": "Vídeo 31",
-   "visualizacoes": 902
+   "visualizacoes": 905
   },
   {
    "ordem": 32,
@@ -305,7 +305,7 @@
  ],
  "meta": [
   {
-   "atualizado": "2026-12-23T10:35:00-03:00"
+   "atualizado": "2026-12-24T09:50:00-03:00"
   }
  ],
  "estrategias": [
@@ -319,56 +319,56 @@
   {
    "area": "vendas",
    "ordem": 2,
+   "titulo": "Último dia sem taxa: 25/12",
+   "texto": "Stories, WhatsApp e lista de compradores: a taxa zero acaba amanhã, 25/12.",
+   "base": "Já feito: post 'Especial de Natal com taxa zero' de 23/12 e reel do @manoelladams."
+  },
+  {
+   "area": "vendas",
+   "ordem": 3,
    "titulo": "All Inclusive: só 64 lugares",
    "texto": "Anunciar a escassez real do All Inclusive e levar quem perder para o Open Bar.",
    "base": "Dado: All Inclusive tem 436 de 500 lugares ocupados; Open Bar, 710 de 2.000."
   },
   {
    "area": "vendas",
-   "ordem": 3,
-   "titulo": "Cupom próprio nos stories do @floripa",
-   "texto": "Pedir stories do @floripa com link e cupom exclusivo para medir as vendas.",
-   "base": "Já feito: em 22/12 o @floripa postou que a virada dele é no Na Ilha."
-  },
-  {
-   "area": "vendas",
    "ordem": 4,
-   "titulo": "Anunciar a data do último lote",
-   "texto": "Avisar com 48 h a virada para o lote final, com contagem nos stories.",
-   "base": "Mercado: o Réveillon Celebration anunciou virada de lote a menos de 10 dias."
+   "titulo": "Mais 3 reels de criadores de Floripa",
+   "texto": "Fechar reels de criadores locais com link de compra até 30/12, no mesmo formato.",
+   "base": "Já feito: reel do @manoelladams de 23/12 teve 794 curtidas, mais que o perfil."
   },
   {
    "area": "marketing",
    "ordem": 1,
-   "titulo": "Reel de contagem regressiva diário",
-   "texto": "Repetir o reel 'Faltam X dias' todo dia até 31/12, com a vista e o link.",
-   "base": "Já feito: o reel 'Faltam 10 dias' de 22/12 teve 183 curtidas e 70 comentários."
+   "titulo": "Melhor vista dos fogos da ponte",
+   "texto": "Reels com a vista do Na Ilha de frente para os fogos da Ponte Hercílio Luz.",
+   "base": "Mercado: a prefeitura terá 16 balsas e fogos na Ponte Hercílio Luz (NSC Total)."
   },
   {
    "area": "marketing",
    "ordem": 2,
-   "titulo": "Reels da vista como anúncio",
-   "texto": "Usar os 2 reels da vista da ponte como anúncio com link de compra até 31/12.",
-   "base": "Já feito: reels da vista de 15 e 16/12 tiveram 277 e 272 curtidas, os maiores."
+   "titulo": "Reel de contagem regressiva diário",
+   "texto": "Repetir o reel 'Faltam X dias' todo dia até 31/12, com a vista e o link.",
+   "base": "Já feito: reel de 23/12 teve 307 curtidas; o 'Faltam 10 dias' de 22/12, 183."
   },
   {
    "area": "marketing",
    "ordem": 3,
    "titulo": "Novo TikTok no formato do campeão",
    "texto": "Gravar 2 vídeos no mesmo formato do vídeo mais visto, com chamada de compra.",
-   "base": "Dado: um vídeo do TikTok tem 10,7 mil views; o perfil tem só 133 seguidores."
+   "base": "Dado: o vídeo campeão do TikTok chegou a 11,1 mil views; o perfil tem 136 seguidores."
   },
   {
    "area": "marketing",
    "ordem": 4,
-   "titulo": "Entrar nas listas de festas do NSC",
-   "texto": "Pedir inclusão do Na Ilha nas listas de réveillon do NSC Total e Clube NSC.",
-   "base": "Mercado: o NSC Total publica listas de festas de virada com desconto do Clube NSC."
+   "titulo": "Corrigir guias com o nome antigo",
+   "texto": "Pedir ao blog da BlaBlaCar que liste o Na Ilha no lugar da festa de 2026.",
+   "base": "Mercado: o guia de réveillon em Floripa da BlaBlaCar ainda mostra o nome antigo."
   }
  ],
  "estrategias_meta": [
   {
-   "fontes": "Fontes: redes do Na Ilha, @floripa, NSC Total, Sympla, Tribuna do Sertão. Atualizado em 23/12."
+   "fontes": "Fontes: redes do Na Ilha, @manoelladams, NSC Total, blog BlaBlaCar. Atualizado em 24/12."
   }
  ],
  "historico": [
@@ -421,6 +421,16 @@
    "tt_seguidores": 133,
    "tt_curtidas": 2136,
    "tt_views": 47217
+  },
+  {
+   "data": "2026-12-24",
+   "vendidos": 1047,
+   "cortesias": 99,
+   "publico": 1146,
+   "ig_seguidores": 14152,
+   "tt_seguidores": 136,
+   "tt_curtidas": 2214,
+   "tt_views": 48968
   }
  ]
 }
